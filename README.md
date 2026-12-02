@@ -2,7 +2,7 @@
 
 استمع لإذاعة القرآن الكريم من القاهرة مباشرة، وسجّل مقاطع من البث واحفظها في قائمة تسجيلاتك. مجاني.
 
-**الإصدار الحالي: 0.3.9**
+**الإصدار الحالي: 0.3.10**
 
 ## التحميل
 https://github.com/sis-labs-eg/samaa-app/releases/latest/download/Samaa.apk
@@ -31,7 +31,7 @@ sis.support.eg@gmail.com
 
 Listen live to Cairo Quran Radio and record clips from the stream. Free.
 
-**Current version: 0.3.9.** Download: https://github.com/sis-labs-eg/samaa-app/releases/latest/download/Samaa.apk
+**Current version: 0.3.10.** Download: https://github.com/sis-labs-eg/samaa-app/releases/latest/download/Samaa.apk
 
 Install notes: allow installs from your browser once. Google Play Protect may warn about an unknown app because Samaa is not on Google Play yet: tap "More details", then "Install anyway". If you have an older Samaa installed, uninstall it first (local recordings are removed with it).
 
